@@ -1,0 +1,76 @@
+[[keyboard.bindings]]
+key = "Enter"
+mods = "Shift"
+chars = "\u001B[13;2u"
+# Modern Alacritty Config
+[mouse]
+# This hides the mouse cursor as soon as you start typing
+hide_when_typing = true
+
+# This prevents the cursor from changing shape when you hold Shift/Alt
+# by disabling the "bindings" that Alacritty uses for internal selection
+bindings = []
+[font]
+size = 14.0
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "Bold"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Italic"
+# Modern Window Look
+[window]
+opacity = 0.85 # 0.0 is invisible, 1.0 is opaque
+padding = { x = 10, y = 0 } # Adds internal whitespace "breathing room"
+decorations = "None"      # Removes title bar (handled by Sway anyway)
+dynamic_padding = false
+# Adjust line height for a cleaner look (optional)
+[font.offset]
+x = 0
+y = 2  # Adds space between lines
+[env]
+TERM = "xterm-256color"
+# -----------------------------------------------------------------
+# THEME: Catppuccin Mocha (Modern Pastel)
+# -----------------------------------------------------------------
+[colors.primary]
+background = "#1E1E2E"
+foreground = "#CDD6F4"
+
+[colors.cursor]
+text = "#1E1E2E"
+cursor = "#F5E0DC"
+
+[colors.vi_mode_cursor]
+text = "#1E1E2E"
+cursor = "#B4BEFE"
+
+[colors.selection]
+text = "#1E1E2E"
+background = "#F5E0DC"
+
+[colors.normal]
+black   = "#45475A"
+red     = "#F38BA8"
+green   = "#A6E3A1"
+yellow  = "#F9E2AF"
+blue    = "#89B4FA"
+magenta = "#F5C2E7"
+cyan    = "#94E2D5"
+white   = "#BAC2DE"
+
+[colors.bright]
+black   = "#585B70"
+red     = "#F38BA8"
+green   = "#A6E3A1"
+yellow  = "#F9E2AF"
+blue    = "#89B4FA"
+magenta = "#F5C2E7"
+cyan    = "#94E2D5"
+white   = "#A6ADC8"
